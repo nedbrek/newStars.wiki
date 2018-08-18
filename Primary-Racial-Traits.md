@@ -24,7 +24,7 @@ Starting tech: 1/6/1/0/0/0
 
 ## Terraformers - masters at remaking planets
 
-You instantly terraform any planet you occupy, and have special components for removing terraforming from your enemies or applying terraforming to friends'. Over time, you automatically alter the underlying planet values to better favor your species.
+You instantly terraform any planet you occupy, and have special components for removing terraforming from your enemies' planets or applying terraforming to friends'. Over time, you automatically alter the underlying planet values to better favor your species.
 
 Starting tech: 1/1/1/2/0/6
 
