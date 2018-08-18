@@ -1,4 +1,4 @@
-Every race has one Primary Racial Trait (PRT). You can have any number of [[Lesser Racial Traits]](LRT).
+Every race has one Primary Racial Trait (PRT). You can have any number of [[Lesser Racial Traits]] (LRT).
 
 Your PRT will have a large impact on your strategy and game experience. Review them all carefully, and choose one wisely!
 
