@@ -12,7 +12,7 @@ Starting tech: 3/3/3/3/3/3
 
 ## Survivalists - an unstoppable will to survive
 
-Your people receive a bonus when defending against planetary invasion, and continue to reproduce (at half the regular rate) while in transit. You have access to components which act as both shields and armor, a miniature gatling gun, a very large freighter, and minefields more likely to stop enemies (without damage). You cannot build smart bombs, but planetary defenses cost less than usual.
+Your people receive a bonus when defending against planetary invasion, and continue to reproduce (at half the regular rate) while in transit. You have access to components which act as both shields and armor, a miniature gatling gun, a very large freighter, and minefields more likely to stop enemies (without damage). You cannot build smart bombs, but planetary defenses cost 40% less than usual. Weapons will cost you 25% more.
 
 Starting tech: 0/0/0/0/0/0
 
