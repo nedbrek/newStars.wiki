@@ -30,7 +30,7 @@ Starting tech: 1/1/1/2/0/6
 
 ## Sprinters - start fast, but can burn out later
 
-Your population grows at double the rate, but your maximum population is halved. You can build very cheap colony ships, but cannot build star gates. You also receive a powerful and versatile ship hull, with a size between cruisers and battleships.
+Your population grows at double the rate, but your maximum population is halved. You can build very cheap colony ships, but cannot build star gates. You also receive a powerful and versatile ship hull - bigger than a cruiser, but smaller than a battleship.
 
 Starting tech: 0/0/0/0/0/0
 
