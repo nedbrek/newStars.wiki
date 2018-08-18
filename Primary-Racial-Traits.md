@@ -42,7 +42,7 @@ Starting tech: 0/0/2/0/0/2
 
 ## Stealth - life in the shadows
 
-All your ships have cloaking built-in, and you have access to more powerful stealth components.  Your spies bring in a portion of all the research other players are working on. You can build ships capable of stealing minerals from other players, and can move somewhat faster through their minefields.
+All your ships have cloaking built-in, and you have access to more powerful stealth components. Cargo does not degrade your cloaking (unlike all other races). Your spies bring in a portion of all the research other players are working on. You can build ships capable of stealing minerals from other players, and can move somewhat faster through their minefields.
 
 Starting tech: 0/0/0/0/5/0
 
