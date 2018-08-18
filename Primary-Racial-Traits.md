@@ -54,7 +54,7 @@ Starting tech: 4/0/0/0/0/0
 
 ## Star Gates – experts at building star gates
 
-Your star gates allow ships to carry cargo (the gates of other species do not). You also have access to more variety and more capable star gates. You receive one extra planet (in galaxy sizes above tiny). You can scan any planet where there is a star gate, and exceeding the limits of a star gate is less likely to damage your ships.
+Your star gates allow ships to carry cargo (the gates of other races do not). You also have access to more variety and more capable star gates. You receive one extra planet (in galaxy sizes above tiny). You can scan any planet where there is a star gate, and exceeding the limits of a star gate is less likely to damage your ships.
 
 Starting tech: 0/0/5/5/0/0
 
